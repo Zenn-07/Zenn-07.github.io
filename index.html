@@ -13,25 +13,45 @@
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #f3f4f6;
+            background-color: #f0f2f5;
+        }
+        .card-hover-effect:hover {
+            transform: translateY(-8px) rotate(1deg); /* Bolder lift with a slight rotation */
+            box-shadow: 0 20px 25px rgba(0, 0, 0, 0.15); /* More pronounced shadow */
+        }
+        .text-gradient {
+            background-image: linear-gradient(to right, #8b5cf6, #ec4899); /* Bright purple to pink */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-gradient {
+            background-image: linear-gradient(to right, #4c51bf, #6b46c1); /* Darker purple to indigo */
         }
     </style>
 </head>
 <body class="text-gray-800">
 
     <!-- Header Section -->
-    <header class="bg-white shadow-sm py-4 md:py-6 sticky top-0 z-50">
+    <header class="bg-white shadow-xl py-4 md:py-6 sticky top-0 z-50">
         <div class="container mx-auto px-4 flex justify-center md:justify-start">
-            <h1 class="text-3xl font-bold text-indigo-600 rounded-lg">Zen</h1>
+            <h1 class="text-5xl font-extrabold text-gradient">Zen</h1>
         </div>
     </header>
 
     <!-- Main Content Container -->
-    <main class="container mx-auto px-4 py-8">
+    <main class="container mx-auto px-4 py-12">
+
+        <!-- Hero Section -->
+        <section class="hero-gradient text-white p-8 md:p-12 rounded-3xl shadow-2xl mb-12 transform hover:scale-105 transition-transform duration-500">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">Hello, I'm Zen.</h2>
+            <p class="text-lg md:text-xl leading-relaxed">
+                Welcome to my digital space. I'm a student at Vidya Academy of Science and Technology from Thrissur, with a deep-seated passion for video games.
+            </p>
+        </section>
 
         <!-- About Me Section -->
-        <section class="bg-white p-6 md:p-8 rounded-xl shadow-md mb-8">
-            <h2 class="text-2xl font-bold text-indigo-700 mb-4 rounded-lg">About Me</h2>
+        <section class="bg-white p-6 md:p-8 rounded-3xl shadow-md mb-8 transform transition-transform duration-300 card-hover-effect">
+            <h2 class="text-3xl font-bold text-gradient mb-4">About Me</h2>
             <div class="space-y-4 text-lg">
                 <p><span class="font-semibold text-gray-900">Name:</span> Zen</p>
                 <p><span class="font-semibold text-gray-900">Hometown:</span> Thrissur</p>
@@ -41,29 +61,29 @@
         </section>
 
         <!-- Video Games Section -->
-        <section class="bg-white p-6 md:p-8 rounded-xl shadow-md mb-8">
-            <h2 class="text-2xl font-bold text-indigo-700 mb-4 rounded-lg">My Passion for Gaming</h2>
+        <section class="bg-white p-6 md:p-8 rounded-3xl shadow-md mb-8 transform transition-transform duration-300 card-hover-effect">
+            <h2 class="text-3xl font-bold text-gradient mb-4">My Passion for Gaming</h2>
             <p class="text-lg text-gray-600 mb-6">
                 I'm an avid video game player, drawn to the immersive worlds, challenging puzzles, and competitive spirit. I enjoy a wide range of genres, from action-packed adventures to strategic simulators.
             </p>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Example Card 1 -->
-                <div class="bg-gray-100 p-4 rounded-lg shadow-sm">
-                    <h3 class="font-semibold text-gray-900 mb-2">Strategy Games</h3>
+                <div class="bg-indigo-50 p-4 rounded-xl shadow-sm transition-transform duration-300 transform hover:scale-105">
+                    <h3 class="font-semibold text-indigo-700 mb-2">Strategy Games</h3>
                     <p class="text-sm text-gray-600">
                         I enjoy the depth and complexity of strategy games, where every decision has an impact on the outcome.
                     </p>
                 </div>
                 <!-- Example Card 2 -->
-                <div class="bg-gray-100 p-4 rounded-lg shadow-sm">
-                    <h3 class="font-semibold text-gray-900 mb-2">Role-Playing Games (RPGs)</h3>
+                <div class="bg-indigo-50 p-4 rounded-xl shadow-sm transition-transform duration-300 transform hover:scale-105">
+                    <h3 class="font-semibold text-indigo-700 mb-2">Role-Playing Games (RPGs)</h3>
                     <p class="text-sm text-gray-600">
                         RPGs let me explore rich narratives and become a part of epic stories in fantastical settings.
                     </p>
                 </div>
                 <!-- Example Card 3 -->
-                <div class="bg-gray-100 p-4 rounded-lg shadow-sm">
-                    <h3 class="font-semibold text-gray-900 mb-2">Action & Adventure</h3>
+                <div class="bg-indigo-50 p-4 rounded-xl shadow-sm transition-transform duration-300 transform hover:scale-105">
+                    <h3 class="font-semibold text-indigo-700 mb-2">Action & Adventure</h3>
                     <p class="text-sm text-gray-600">
                         The thrill of action and the challenge of discovery in adventure games keep me engaged and entertained.
                     </p>
@@ -74,7 +94,7 @@
     </main>
 
     <!-- Footer Section -->
-    <footer class="bg-gray-900 text-white py-4 mt-8">
+    <footer class="bg-gray-900 text-white py-6 mt-8">
         <div class="container mx-auto px-4 text-center text-sm">
             <p>&copy; 2024 Zen. All rights reserved.</p>
         </div>
